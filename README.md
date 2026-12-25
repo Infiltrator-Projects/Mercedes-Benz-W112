@@ -4,6 +4,14 @@
 
 ![Mercedes-Benz W112 — 300 SE](previewimage.png)
 
+## History
+
+A broad strip of chrome along the side and bright trim around the wheel arches helped identify the **300 SE** when it joined the Fintail range in 1961. The resemblance to the 220 SE was close, yet the engineering underneath earned the new flagship its own series number, W112.
+
+The three-litre straight-six had a light-alloy block and mechanical petrol injection. Air springs maintained the car’s ride height as passengers and luggage came aboard, and disc brakes were fitted at all four wheels. In 1962 the same mechanical package became available in the pillarless coupé and cabriolet.
+
+At Geneva in March 1963 Mercedes-Benz presented the 300 SE long-wheelbase saloon. An extra 100 mm went entirely to the rear compartment. Longer back doors made entry easier, and the additional legroom established a pattern that would become a defining feature of the long-wheelbase S-Class.
+
 ## Installation
 
 1. [Download 900000112.zip](https://github.com/Infiltrator-Projects/Mercedes-Benz-W112/raw/refs/heads/main/production/900000112.zip).
