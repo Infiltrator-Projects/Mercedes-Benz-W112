@@ -14,8 +14,8 @@ At Geneva in March 1963 Mercedes-Benz presented the 300 SE long-wheelbase saloon
 
 ## Installation
 
-1. [Download 900000112.zip](https://github.com/Infiltrator-Projects/Mercedes-Benz-W112/raw/refs/heads/main/production/900000112.zip).
-2. Extract the ZIP into `SovietRepublic/media_soviet/workshop_wip/`.
+1. [Download 900000112.tar.xz](https://github.com/Infiltrator-Projects/Mercedes-Benz-W112/raw/refs/heads/main/production/900000112.tar.xz).
+2. Extract the archive into `SovietRepublic/media_soviet/workshop_wip/`.
 3. Check that the file is at `workshop_wip/900000112/workshopconfig.ini`.
 
 ## Vehicles

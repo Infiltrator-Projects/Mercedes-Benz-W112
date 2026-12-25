@@ -22,14 +22,14 @@
         "$TYPE VEHICLETYPE_ROAD",
         "$LOD1 lod1.nmf",
         "$LODDISTANCE1 95",
-        "$LIGHT_FORWARD 0.65200 0.72900 2.36650",
-        "$LIGHT_FORWARD -0.65200 0.72900 2.36650",
-        "$LIGHT_BLINKER 0.72204 0.74800 2.33750",
-        "$LIGHT_BLINKER -0.72204 0.74800 2.33750",
-        "$LIGHT_BACKWARD 0.61800 0.59200 -2.35750",
-        "$LIGHT_BACKWARD -0.61800 0.59200 -2.35750",
-        "$LIGHT_BLINKER 0.71700 0.61400 -2.34750",
-        "$LIGHT_BLINKER -0.71700 0.61400 -2.34750",
+        "$LIGHT_FORWARD -0.69400 0.72000 2.34550",
+        "$LIGHT_FORWARD 0.69400 0.72000 2.34550",
+        "$LIGHT_BLINKER -0.69400 0.84400 2.34750",
+        "$LIGHT_BLINKER 0.69400 0.84400 2.34750",
+        "$LIGHT_BACKWARD -0.60900 0.62100 -2.33950",
+        "$LIGHT_BACKWARD 0.60900 0.62100 -2.33950",
+        "$LIGHT_BLINKER -0.74800 0.64000 -2.33450",
+        "$LIGHT_BLINKER 0.74800 0.64000 -2.33450",
         "$PARTICLE_MOVEMENT vehicle_medium 0.45500 0.22700 -2.40950",
         "$COST_USD 1",
         "$MOVEMENT_SPEED 175",
@@ -57,11 +57,7 @@
         67.706,
         117.997,
         175
-      ],
-      "source": {
-        "main": "b17bf1c270f7189e2824eaf8",
-        "lod1": "398289c2862b6db0423d5726"
-      }
+      ]
     },
     "w112_300se_coupe_1962": {
       "name": "Mercedes-Benz 300 SE (W112) - Coupé [118 kW]",
@@ -70,14 +66,14 @@
         "$TYPE VEHICLETYPE_ROAD",
         "$LOD1 lod1.nmf",
         "$LODDISTANCE1 95",
-        "$LIGHT_FORWARD 0.65200 0.72900 2.36650",
-        "$LIGHT_FORWARD -0.65200 0.72900 2.36650",
-        "$LIGHT_BLINKER 0.72204 0.74800 2.33750",
-        "$LIGHT_BLINKER -0.72204 0.74800 2.33750",
-        "$LIGHT_BACKWARD 0.61800 0.59200 -2.35750",
-        "$LIGHT_BACKWARD -0.61800 0.59200 -2.35750",
-        "$LIGHT_BLINKER 0.71700 0.61400 -2.34750",
-        "$LIGHT_BLINKER -0.71700 0.61400 -2.34750",
+        "$LIGHT_FORWARD -0.69400 0.72000 2.34800",
+        "$LIGHT_FORWARD 0.69400 0.72000 2.34800",
+        "$LIGHT_BLINKER -0.69400 0.84400 2.35000",
+        "$LIGHT_BLINKER 0.69400 0.84400 2.35000",
+        "$LIGHT_BACKWARD -0.60900 0.62100 -2.34200",
+        "$LIGHT_BACKWARD 0.60900 0.62100 -2.34200",
+        "$LIGHT_BLINKER -0.74800 0.64000 -2.33700",
+        "$LIGHT_BLINKER 0.74800 0.64000 -2.33700",
         "$PARTICLE_MOVEMENT vehicle_medium 0.45500 0.22700 -2.40950",
         "$COST_USD 1",
         "$MOVEMENT_SPEED 185",
@@ -105,11 +101,7 @@
         71.575,
         124.74,
         185
-      ],
-      "source": {
-        "main": "f9323b6d4bf8bfbf7ddf7f52",
-        "lod1": "f8da3452c2a814bbec41f6df"
-      }
+      ]
     },
     "w112_300se_cabriolet_1962": {
       "name": "Mercedes-Benz 300 SE (W112) - Cabriolet [118 kW]",
@@ -118,14 +110,14 @@
         "$TYPE VEHICLETYPE_ROAD",
         "$LOD1 lod1.nmf",
         "$LODDISTANCE1 95",
-        "$LIGHT_FORWARD 0.65200 0.72900 2.36650",
-        "$LIGHT_FORWARD -0.65200 0.72900 2.36650",
-        "$LIGHT_BLINKER 0.72204 0.74800 2.33750",
-        "$LIGHT_BLINKER -0.72204 0.74800 2.33750",
-        "$LIGHT_BACKWARD 0.61800 0.59200 -2.35750",
-        "$LIGHT_BACKWARD -0.61800 0.59200 -2.35750",
-        "$LIGHT_BLINKER 0.71700 0.61400 -2.34750",
-        "$LIGHT_BLINKER -0.71700 0.61400 -2.34750",
+        "$LIGHT_FORWARD -0.69400 0.72000 2.34800",
+        "$LIGHT_FORWARD 0.69400 0.72000 2.34800",
+        "$LIGHT_BLINKER -0.69400 0.84400 2.35000",
+        "$LIGHT_BLINKER 0.69400 0.84400 2.35000",
+        "$LIGHT_BACKWARD -0.60900 0.62100 -2.34200",
+        "$LIGHT_BACKWARD 0.60900 0.62100 -2.34200",
+        "$LIGHT_BLINKER -0.74800 0.64000 -2.33700",
+        "$LIGHT_BLINKER 0.74800 0.64000 -2.33700",
         "$PARTICLE_MOVEMENT vehicle_medium 0.45500 0.22700 -2.40950",
         "$COST_USD 1",
         "$MOVEMENT_SPEED 185",
@@ -153,11 +145,7 @@
         71.575,
         124.74,
         185
-      ],
-      "source": {
-        "main": "f6b704af093d2a86c5f2b845",
-        "lod1": "31cdf00c83f673329b24915a"
-      }
+      ]
     },
     "w112_300se_1964": {
       "name": "Mercedes-Benz 300 SE (W112) [125 kW]",
@@ -166,14 +154,14 @@
         "$TYPE VEHICLETYPE_ROAD",
         "$LOD1 lod1.nmf",
         "$LODDISTANCE1 95",
-        "$LIGHT_FORWARD 0.65200 0.72900 2.36650",
-        "$LIGHT_FORWARD -0.65200 0.72900 2.36650",
-        "$LIGHT_BLINKER 0.72204 0.74800 2.33750",
-        "$LIGHT_BLINKER -0.72204 0.74800 2.33750",
-        "$LIGHT_BACKWARD 0.61800 0.59200 -2.35750",
-        "$LIGHT_BACKWARD -0.61800 0.59200 -2.35750",
-        "$LIGHT_BLINKER 0.71700 0.61400 -2.34750",
-        "$LIGHT_BLINKER -0.71700 0.61400 -2.34750",
+        "$LIGHT_FORWARD -0.69400 0.72000 2.34550",
+        "$LIGHT_FORWARD 0.69400 0.72000 2.34550",
+        "$LIGHT_BLINKER -0.69400 0.84400 2.34750",
+        "$LIGHT_BLINKER 0.69400 0.84400 2.34750",
+        "$LIGHT_BACKWARD -0.60900 0.62100 -2.33950",
+        "$LIGHT_BACKWARD 0.60900 0.62100 -2.33950",
+        "$LIGHT_BLINKER -0.74800 0.64000 -2.33450",
+        "$LIGHT_BLINKER 0.74800 0.64000 -2.33450",
         "$PARTICLE_MOVEMENT vehicle_medium 0.45500 0.22700 -2.40950",
         "$COST_USD 1",
         "$MOVEMENT_SPEED 185",
@@ -201,11 +189,7 @@
         71.575,
         124.74,
         185
-      ],
-      "source": {
-        "main": "b17bf1c270f7189e2824eaf8",
-        "lod1": "398289c2862b6db0423d5726"
-      }
+      ]
     },
     "w112_300se_coupe_1964": {
       "name": "Mercedes-Benz 300 SE (W112) - Coupé [125 kW]",
@@ -214,14 +198,14 @@
         "$TYPE VEHICLETYPE_ROAD",
         "$LOD1 lod1.nmf",
         "$LODDISTANCE1 95",
-        "$LIGHT_FORWARD 0.65200 0.72900 2.36650",
-        "$LIGHT_FORWARD -0.65200 0.72900 2.36650",
-        "$LIGHT_BLINKER 0.72204 0.74800 2.33750",
-        "$LIGHT_BLINKER -0.72204 0.74800 2.33750",
-        "$LIGHT_BACKWARD 0.61800 0.59200 -2.35750",
-        "$LIGHT_BACKWARD -0.61800 0.59200 -2.35750",
-        "$LIGHT_BLINKER 0.71700 0.61400 -2.34750",
-        "$LIGHT_BLINKER -0.71700 0.61400 -2.34750",
+        "$LIGHT_FORWARD -0.69400 0.72000 2.34800",
+        "$LIGHT_FORWARD 0.69400 0.72000 2.34800",
+        "$LIGHT_BLINKER -0.69400 0.84400 2.35000",
+        "$LIGHT_BLINKER 0.69400 0.84400 2.35000",
+        "$LIGHT_BACKWARD -0.60900 0.62100 -2.34200",
+        "$LIGHT_BACKWARD 0.60900 0.62100 -2.34200",
+        "$LIGHT_BLINKER -0.74800 0.64000 -2.33700",
+        "$LIGHT_BLINKER 0.74800 0.64000 -2.33700",
         "$PARTICLE_MOVEMENT vehicle_medium 0.45500 0.22700 -2.40950",
         "$COST_USD 1",
         "$MOVEMENT_SPEED 195",
@@ -249,11 +233,7 @@
         75.444,
         131.483,
         195
-      ],
-      "source": {
-        "main": "f9323b6d4bf8bfbf7ddf7f52",
-        "lod1": "f8da3452c2a814bbec41f6df"
-      }
+      ]
     },
     "w112_300se_cabriolet_1964": {
       "name": "Mercedes-Benz 300 SE (W112) - Cabriolet [125 kW]",
@@ -262,14 +242,14 @@
         "$TYPE VEHICLETYPE_ROAD",
         "$LOD1 lod1.nmf",
         "$LODDISTANCE1 95",
-        "$LIGHT_FORWARD 0.65200 0.72900 2.36650",
-        "$LIGHT_FORWARD -0.65200 0.72900 2.36650",
-        "$LIGHT_BLINKER 0.72204 0.74800 2.33750",
-        "$LIGHT_BLINKER -0.72204 0.74800 2.33750",
-        "$LIGHT_BACKWARD 0.61800 0.59200 -2.35750",
-        "$LIGHT_BACKWARD -0.61800 0.59200 -2.35750",
-        "$LIGHT_BLINKER 0.71700 0.61400 -2.34750",
-        "$LIGHT_BLINKER -0.71700 0.61400 -2.34750",
+        "$LIGHT_FORWARD -0.69400 0.72000 2.34800",
+        "$LIGHT_FORWARD 0.69400 0.72000 2.34800",
+        "$LIGHT_BLINKER -0.69400 0.84400 2.35000",
+        "$LIGHT_BLINKER 0.69400 0.84400 2.35000",
+        "$LIGHT_BACKWARD -0.60900 0.62100 -2.34200",
+        "$LIGHT_BACKWARD 0.60900 0.62100 -2.34200",
+        "$LIGHT_BLINKER -0.74800 0.64000 -2.33700",
+        "$LIGHT_BLINKER 0.74800 0.64000 -2.33700",
         "$PARTICLE_MOVEMENT vehicle_medium 0.45500 0.22700 -2.40950",
         "$COST_USD 1",
         "$MOVEMENT_SPEED 195",
@@ -297,11 +277,7 @@
         75.444,
         131.483,
         195
-      ],
-      "source": {
-        "main": "f6b704af093d2a86c5f2b845",
-        "lod1": "31cdf00c83f673329b24915a"
-      }
+      ]
     },
     "w112_300selang_1963": {
       "name": "Mercedes-Benz 300 SE lang (W112) [118 kW]",
@@ -310,14 +286,14 @@
         "$TYPE VEHICLETYPE_ROAD",
         "$LOD1 lod1.nmf",
         "$LODDISTANCE1 95",
-        "$LIGHT_FORWARD 0.65200 0.72900 2.41650",
-        "$LIGHT_FORWARD -0.65200 0.72900 2.41650",
-        "$LIGHT_BLINKER 0.72204 0.74800 2.38750",
-        "$LIGHT_BLINKER -0.72204 0.74800 2.38750",
-        "$LIGHT_BACKWARD 0.61800 0.59200 -2.40750",
-        "$LIGHT_BACKWARD -0.61800 0.59200 -2.40750",
-        "$LIGHT_BLINKER 0.71700 0.61400 -2.39750",
-        "$LIGHT_BLINKER -0.71700 0.61400 -2.39750",
+        "$LIGHT_FORWARD -0.69400 0.72000 2.39550",
+        "$LIGHT_FORWARD 0.69400 0.72000 2.39550",
+        "$LIGHT_BLINKER -0.69400 0.84400 2.39750",
+        "$LIGHT_BLINKER 0.69400 0.84400 2.39750",
+        "$LIGHT_BACKWARD -0.60900 0.62100 -2.38950",
+        "$LIGHT_BACKWARD 0.60900 0.62100 -2.38950",
+        "$LIGHT_BLINKER -0.74800 0.64000 -2.38450",
+        "$LIGHT_BLINKER 0.74800 0.64000 -2.38450",
         "$PARTICLE_MOVEMENT vehicle_medium 0.45500 0.22700 -2.45950",
         "$COST_USD 1",
         "$MOVEMENT_SPEED 175",
@@ -345,11 +321,7 @@
         67.706,
         117.997,
         175
-      ],
-      "source": {
-        "main": "7bc869cf72b32540412cbccd",
-        "lod1": "a9bc24f4f788b349747fb694"
-      }
+      ]
     },
     "w112_300selang_1964": {
       "name": "Mercedes-Benz 300 SE lang (W112) [125 kW]",
@@ -358,14 +330,14 @@
         "$TYPE VEHICLETYPE_ROAD",
         "$LOD1 lod1.nmf",
         "$LODDISTANCE1 95",
-        "$LIGHT_FORWARD 0.65200 0.72900 2.41650",
-        "$LIGHT_FORWARD -0.65200 0.72900 2.41650",
-        "$LIGHT_BLINKER 0.72204 0.74800 2.38750",
-        "$LIGHT_BLINKER -0.72204 0.74800 2.38750",
-        "$LIGHT_BACKWARD 0.61800 0.59200 -2.40750",
-        "$LIGHT_BACKWARD -0.61800 0.59200 -2.40750",
-        "$LIGHT_BLINKER 0.71700 0.61400 -2.39750",
-        "$LIGHT_BLINKER -0.71700 0.61400 -2.39750",
+        "$LIGHT_FORWARD -0.69400 0.72000 2.39550",
+        "$LIGHT_FORWARD 0.69400 0.72000 2.39550",
+        "$LIGHT_BLINKER -0.69400 0.84400 2.39750",
+        "$LIGHT_BLINKER 0.69400 0.84400 2.39750",
+        "$LIGHT_BACKWARD -0.60900 0.62100 -2.38950",
+        "$LIGHT_BACKWARD 0.60900 0.62100 -2.38950",
+        "$LIGHT_BLINKER -0.74800 0.64000 -2.38450",
+        "$LIGHT_BLINKER 0.74800 0.64000 -2.38450",
         "$PARTICLE_MOVEMENT vehicle_medium 0.45500 0.22700 -2.45950",
         "$COST_USD 1",
         "$MOVEMENT_SPEED 185",
@@ -393,11 +365,7 @@
         71.575,
         124.74,
         185
-      ],
-      "source": {
-        "main": "7bc869cf72b32540412cbccd",
-        "lod1": "a9bc24f4f788b349747fb694"
-      }
+      ]
     }
   },
   "paints": {
